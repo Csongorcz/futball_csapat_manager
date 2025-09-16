@@ -6,11 +6,6 @@ A rendszer nyitott felépítésű, így **bárki regisztrálhat**, és **bárki 
 
 A cél egy olyan felület megteremtése, ahol az **edzők** könnyen kezelhetik a mérkőzéseket, edzéseket, játékosokat és statisztikákat, míg a **játékosok** gyorsan hozzáférhetnek minden fontos információhoz, és kapcsolatban maradhatnak egymással.
 
-Az alkalmazás egy **végtelen csapatot támogató rendszer**, ahol:
-- Az **edző (csapatkezelő)** új csapatot hozhat létre, meghívhatja a már regisztrált játékosokat, és kezelheti az eseményeket.
-- A **játékosok** egyetlen aktív csapathoz csatlakozhatnak (első verzió), de bármikor kiléphetnek és másik csapatba igazolhatnak.  
-- A csapatok és a játékosok **globális adatbázisban** vannak nyilvántartva, így a keresés és meghívás egyszerű és gyors.
-
 Az alkalmazás fő előnye, hogy **egy helyen biztosít minden fontos funkciót**, amely a csapat mindennapi életét megkönnyíti: eseményszervezést, statisztikák rögzítését, jelenléti visszajelzést és azonnali kommunikációt.
 
 ---
