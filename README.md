@@ -15,9 +15,10 @@ Az alkalmazás fő előnye, hogy **egy helyen biztosít minden fontos funkciót*
 ### 1. Felhasználói regisztráció és belépés
 - Bárki regisztrálhat e-mail/jelszó vagy külső fiók (pl. Google) használatával.
 - A regisztrációkor nincs kötelező szerepkör, a felhasználó később dönthet, hogy csapatot hoz létre vagy csatlakozik egyhez.
+- Kötelezően meg kell adni: név, születési dátum
 
 ### 2. Csapat létrehozása és kezelése
-- Bármely regisztrált felhasználó új csapatot alapíthat, ezzel **edző/admin** jogosultságot kap az általá létrehozott csapatban.
+- Bármely regisztrált felhasználó új csapatot alapíthat, ezzel **edző/admin** jogosultságot kap az általa létrehozott csapatban.
 - A csapat profiljában megadható név, logó, rövid bemutatás.
 - Az edző jogosult mérkőzések, edzések, statisztikák és meghívások kezelésére.
 
@@ -72,8 +73,9 @@ Az alkalmazás fő előnye, hogy **egy helyen biztosít minden fontos funkciót*
 - Az edző otthoni edzésprogramokat oszthat meg a játékosokkal (pl. futóedzés, erősítő gyakorlatok).
 - A játékosok jelezhetik az elvégzést, opcionálisan képet vagy mért adatokat (pl. idő, távolság) is feltölthetnek.
 
-### 15. Nyilvános meccseredmények
+### 15. Nyilvános meccseredmények és játékosstatisztikák
 - **Nyilvános meccseredmények**: opcionális beállítással a mérkőzések eredményei megoszthatók a nyilvánossággal, így más csapatok, barátok vagy érdeklődők is követhetik a csapat teljesítményét.
+- Egyes játékosok meccseken elért eredményei szezonokra lebontva adatbank szerűen.
 
 ### 16. Többcsapatos tagság és váltás
 - A jövőbeni verziókban lehetőség nyílik **több csapatban való egyidejű részvételre**, például baráti kispályás, nagypályás vagy futsal csapatok között.
